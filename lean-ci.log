@@ -24,202 +24,202 @@ info: batteries: checking out revision 'b25b36a7caf8e237e7d1e6121543078a06777c8a
 info: Cli: cloning https://github.com/leanprover/lean4-cli
 info: Cli: checking out revision '55c37290ff6186e2e965d68cf853a57c0702db82'
 info: mathlib: running post-update hooks
-✔ [5/23] Built Cache.Init (439ms)
-✔ [6/23] Built Batteries.Data.String.Basic (549ms)
-✔ [7/23] Built Cache.Lean (544ms)
-✔ [8/23] Built Cache.Init:c.o (134ms)
-✔ [9/23] Built Batteries.Data.String.Basic:c.o (218ms)
-✔ [10/23] Built Cache.Lean:c.o (197ms)
-✔ [11/23] Built Batteries.Data.Array.Match (1.1s)
-✔ [12/23] Built Batteries.Data.String.Matcher (395ms)
+✔ [5/23] Built Cache.Init (334ms)
+✔ [6/23] Built Cache.Init:c.o (115ms)
+✔ [7/23] Built Cache.Lean (484ms)
+✔ [8/23] Built Batteries.Data.String.Basic (571ms)
+✔ [9/23] Built Cache.Lean:c.o (164ms)
+✔ [10/23] Built Batteries.Data.String.Basic:c.o (141ms)
+✔ [11/23] Built Batteries.Data.Array.Match (1.0s)
+✔ [12/23] Built Batteries.Data.String.Matcher (360ms)
 ✔ [13/23] Built Batteries.Data.Array.Match:c.o (368ms)
-✔ [14/23] Built Batteries.Data.String.Matcher:c.o (250ms)
-✔ [15/23] Built Cache.IO (1.6s)
-✔ [16/23] Built Cache.Hashing (742ms)
-✔ [17/23] Built Cache.Hashing:c.o (716ms)
-✔ [18/23] Built Cache.IO:c.o (1.5s)
-✔ [19/23] Built Cache.Requests (1.6s)
-✔ [20/23] Built Cache.Main (677ms)
-✔ [21/23] Built Cache.Main:c.o (519ms)
+✔ [14/23] Built Batteries.Data.String.Matcher:c.o (221ms)
+✔ [15/23] Built Cache.IO (1.5s)
+✔ [16/23] Built Cache.Hashing (642ms)
+✔ [17/23] Built Cache.Hashing:c.o (510ms)
+✔ [18/23] Built Cache.IO:c.o (1.6s)
+✔ [19/23] Built Cache.Requests (1.5s)
+✔ [20/23] Built Cache.Main (575ms)
+✔ [21/23] Built Cache.Main:c.o (495ms)
 ✔ [22/23] Built Cache.Requests:c.o (1.6s)
-✔ [23/23] Built cache:exe (394ms)
+✔ [23/23] Built cache:exe (365ms)
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
   0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0
-  0      0   0      0   0      0      0      0                              0100  1.09M 100  1.09M   0      0  3.20M      0                              0100  1.09M 100  1.09M   0      0  3.20M      0                              0100  1.09M 100  1.09M   0      0  3.20M      0                              0
+  0      0   0      0   0      0      0      0                              0100  1.09M 100  1.09M   0      0  4.60M      0                              0100  1.09M 100  1.09M   0      0  4.60M      0                              0100  1.09M 100  1.09M   0      0  4.60M      0                              0
 
 installing leantar 0.1.16
 Fetching ProofWidgets cloud release... done!
 Current branch: HEAD
 Using cache (Azure) from origin: leanprover-community/mathlib4
 Attempting to download 7869 file(s) from leanprover-community/mathlib4 cache
-Downloaded: 1 file(s) [attempted 1/7869 = 0%, 190 KB/s]Downloaded: 174 file(s) [attempted 174/7869 = 2%, 1013 KB/s]Downloaded: 404 file(s) [attempted 404/7869 = 5%, 1051 KB/s]Downloaded: 647 file(s) [attempted 647/7869 = 8%, 3636 KB/s]Downloaded: 895 file(s) [attempted 895/7869 = 11%, 1505 KB/s]Downloaded: 1135 file(s) [attempted 1135/7869 = 14%, 3074 KB/s]Downloaded: 1365 file(s) [attempted 1365/7869 = 17%, 1254 KB/s]Downloaded: 1597 file(s) [attempted 1597/7869 = 20%, 1258 KB/s]Downloaded: 1831 file(s) [attempted 1831/7869 = 23%, 2747 KB/s]Downloaded: 2048 file(s) [attempted 2048/7869 = 26%, 3161 KB/s]Downloaded: 2287 file(s) [attempted 2287/7869 = 29%, 1878 KB/s]Downloaded: 2525 file(s) [attempted 2525/7869 = 32%, 1377 KB/s]Downloaded: 2770 file(s) [attempted 2770/7869 = 35%, 828 KB/s]Downloaded: 3000 file(s) [attempted 3000/7869 = 38%, 401 KB/s]Downloaded: 3246 file(s) [attempted 3246/7869 = 41%, 1133 KB/s]Downloaded: 3491 file(s) [attempted 3491/7869 = 44%, 3108 KB/s]Downloaded: 3728 file(s) [attempted 3728/7869 = 47%, 5197 KB/s]Downloaded: 3947 file(s) [attempted 3947/7869 = 50%, 3545 KB/s]Downloaded: 4178 file(s) [attempted 4178/7869 = 53%, 1172 KB/s]Downloaded: 4414 file(s) [attempted 4414/7869 = 56%, 2803 KB/s]Downloaded: 4646 file(s) [attempted 4646/7869 = 59%, 1694 KB/s]Downloaded: 4878 file(s) [attempted 4878/7869 = 61%, 5538 KB/s]Downloaded: 5117 file(s) [attempted 5117/7869 = 65%, 6685 KB/s]Downloaded: 5350 file(s) [attempted 5350/7869 = 67%, 591 KB/s]Downloaded: 5584 file(s) [attempted 5584/7869 = 70%, 1714 KB/s]Downloaded: 5823 file(s) [attempted 5823/7869 = 73%, 3991 KB/s]Downloaded: 6064 file(s) [attempted 6064/7869 = 77%, 6033 KB/s]Downloaded: 6314 file(s) [attempted 6314/7869 = 80%, 749 KB/s]Downloaded: 6547 file(s) [attempted 6547/7869 = 83%, 5960 KB/s]Downloaded: 6777 file(s) [attempted 6777/7869 = 86%, 351 KB/s]Downloaded: 7020 file(s) [attempted 7020/7869 = 89%, 4100 KB/s]Downloaded: 7253 file(s) [attempted 7253/7869 = 92%, 266 KB/s]Downloaded: 7487 file(s) [attempted 7487/7869 = 95%, 1066 KB/s]Downloaded: 7724 file(s) [attempted 7724/7869 = 98%, 1245 KB/s]Downloaded: 7866 file(s) [attempted 7866/7869 = 99%, 1102 KB/s]Downloaded: 7868 file(s) [attempted 7868/7869 = 99%, 212 KB/s]Downloaded: 7869 file(s) [attempted 7869/7869 = 100%, 212 KB/s]
+Downloaded: 1 file(s) [attempted 1/7869 = 0%, 69 KB/s]Downloaded: 36 file(s) [attempted 36/7869 = 0%, 59 KB/s]Downloaded: 101 file(s) [attempted 101/7869 = 1%, 327 KB/s]Downloaded: 173 file(s) [attempted 173/7869 = 2%, 1012 KB/s]Downloaded: 252 file(s) [attempted 252/7869 = 3%, 356 KB/s]Downloaded: 340 file(s) [attempted 340/7869 = 4%, 1168 KB/s]Downloaded: 426 file(s) [attempted 426/7869 = 5%, 187 KB/s]Downloaded: 510 file(s) [attempted 510/7869 = 6%, 755 KB/s]Downloaded: 593 file(s) [attempted 593/7869 = 7%, 136 KB/s]Downloaded: 681 file(s) [attempted 681/7869 = 8%, 210 KB/s]Downloaded: 770 file(s) [attempted 770/7869 = 9%, 1049 KB/s]Downloaded: 855 file(s) [attempted 855/7869 = 10%, 532 KB/s]Downloaded: 936 file(s) [attempted 936/7869 = 11%, 387 KB/s]Downloaded: 1026 file(s) [attempted 1026/7869 = 13%, 840 KB/s]Downloaded: 1121 file(s) [attempted 1121/7869 = 14%, 130 KB/s]Downloaded: 1211 file(s) [attempted 1211/7869 = 15%, 490 KB/s]Downloaded: 1292 file(s) [attempted 1292/7869 = 16%, 512 KB/s]Downloaded: 1380 file(s) [attempted 1380/7869 = 17%, 761 KB/s]Downloaded: 1464 file(s) [attempted 1464/7869 = 18%, 396 KB/s]Downloaded: 1547 file(s) [attempted 1547/7869 = 19%, 815 KB/s]Downloaded: 1631 file(s) [attempted 1631/7869 = 20%, 613 KB/s]Downloaded: 1714 file(s) [attempted 1714/7869 = 21%, 1408 KB/s]Downloaded: 1802 file(s) [attempted 1802/7869 = 22%, 1902 KB/s]Downloaded: 1890 file(s) [attempted 1890/7869 = 24%, 312 KB/s]Downloaded: 1978 file(s) [attempted 1978/7869 = 25%, 470 KB/s]Downloaded: 2063 file(s) [attempted 2063/7869 = 26%, 771 KB/s]Downloaded: 2154 file(s) [attempted 2154/7869 = 27%, 830 KB/s]Downloaded: 2239 file(s) [attempted 2239/7869 = 28%, 120 KB/s]Downloaded: 2327 file(s) [attempted 2327/7869 = 29%, 1108 KB/s]Downloaded: 2412 file(s) [attempted 2412/7869 = 30%, 436 KB/s]Downloaded: 2498 file(s) [attempted 2498/7869 = 31%, 101 KB/s]Downloaded: 2586 file(s) [attempted 2586/7869 = 32%, 995 KB/s]Downloaded: 2674 file(s) [attempted 2674/7869 = 33%, 138 KB/s]Downloaded: 2762 file(s) [attempted 2762/7869 = 35%, 750 KB/s]Downloaded: 2843 file(s) [attempted 2843/7869 = 36%, 963 KB/s]Downloaded: 2929 file(s) [attempted 2929/7869 = 37%, 660 KB/s]Downloaded: 3021 file(s) [attempted 3021/7869 = 38%, 718 KB/s]Downloaded: 3114 file(s) [attempted 3114/7869 = 39%, 504 KB/s]Downloaded: 3195 file(s) [attempted 3195/7869 = 40%, 939 KB/s]Downloaded: 3278 file(s) [attempted 3278/7869 = 41%, 196 KB/s]Downloaded: 3366 file(s) [attempted 3366/7869 = 42%, 530 KB/s]Downloaded: 3454 file(s) [attempted 3454/7869 = 43%, 2177 KB/s]Downloaded: 3542 file(s) [attempted 3542/7869 = 45%, 374 KB/s]Downloaded: 3628 file(s) [attempted 3628/7869 = 46%, 918 KB/s]Downloaded: 3716 file(s) [attempted 3716/7869 = 47%, 249 KB/s]Downloaded: 3801 file(s) [attempted 3801/7869 = 48%, 159 KB/s]Downloaded: 3896 file(s) [attempted 3896/7869 = 49%, 4018 KB/s]Downloaded: 3984 file(s) [attempted 3984/7869 = 50%, 768 KB/s]Downloaded: 4067 file(s) [attempted 4067/7869 = 51%, 219 KB/s]Downloaded: 4158 file(s) [attempted 4158/7869 = 52%, 1326 KB/s]Downloaded: 4248 file(s) [attempted 4248/7869 = 53%, 315 KB/s]Downloaded: 4338 file(s) [attempted 4338/7869 = 55%, 555 KB/s]Downloaded: 4421 file(s) [attempted 4421/7869 = 56%, 538 KB/s]Downloaded: 4505 file(s) [attempted 4505/7869 = 57%, 999 KB/s]Downloaded: 4593 file(s) [attempted 4593/7869 = 58%, 919 KB/s]Downloaded: 4678 file(s) [attempted 4678/7869 = 59%, 622 KB/s]Downloaded: 4766 file(s) [attempted 4766/7869 = 60%, 146 KB/s]Downloaded: 4847 file(s) [attempted 4847/7869 = 61%, 98 KB/s]Downloaded: 4944 file(s) [attempted 4944/7869 = 62%, 947 KB/s]Downloaded: 5041 file(s) [attempted 5041/7869 = 64%, 429 KB/s]Downloaded: 5122 file(s) [attempted 5122/7869 = 65%, 388 KB/s]Downloaded: 5210 file(s) [attempted 5210/7869 = 66%, 1914 KB/s]Downloaded: 5303 file(s) [attempted 5303/7869 = 67%, 1476 KB/s]Downloaded: 5395 file(s) [attempted 5395/7869 = 68%, 133 KB/s]Downloaded: 5481 file(s) [attempted 5481/7869 = 69%, 486 KB/s]Downloaded: 5566 file(s) [attempted 5566/7869 = 70%, 141 KB/s]Downloaded: 5654 file(s) [attempted 5654/7869 = 71%, 2132 KB/s]Downloaded: 5738 file(s) [attempted 5738/7869 = 72%, 444 KB/s]Downloaded: 5826 file(s) [attempted 5826/7869 = 74%, 1330 KB/s]Downloaded: 5911 file(s) [attempted 5911/7869 = 75%, 177 KB/s]Downloaded: 5997 file(s) [attempted 5997/7869 = 76%, 310 KB/s]Downloaded: 6087 file(s) [attempted 6087/7869 = 77%, 172 KB/s]Downloaded: 6171 file(s) [attempted 6171/7869 = 78%, 232 KB/s]Downloaded: 6261 file(s) [attempted 6261/7869 = 79%, 99 KB/s]Downloaded: 6346 file(s) [attempted 6346/7869 = 80%, 904 KB/s]Downloaded: 6434 file(s) [attempted 6434/7869 = 81%, 270 KB/s]Downloaded: 6524 file(s) [attempted 6524/7869 = 82%, 575 KB/s]Downloaded: 6612 file(s) [attempted 6612/7869 = 84%, 327 KB/s]Downloaded: 6691 file(s) [attempted 6691/7869 = 85%, 162 KB/s]Downloaded: 6784 file(s) [attempted 6784/7869 = 86%, 278 KB/s]Downloaded: 6874 file(s) [attempted 6874/7869 = 87%, 275 KB/s]Downloaded: 6962 file(s) [attempted 6962/7869 = 88%, 2775 KB/s]Downloaded: 7043 file(s) [attempted 7043/7869 = 89%, 107 KB/s]Downloaded: 7135 file(s) [attempted 7135/7869 = 90%, 138 KB/s]Downloaded: 7221 file(s) [attempted 7221/7869 = 91%, 3587 KB/s]Downloaded: 7307 file(s) [attempted 7307/7869 = 92%, 74 KB/s]Downloaded: 7392 file(s) [attempted 7392/7869 = 93%, 925 KB/s]Downloaded: 7473 file(s) [attempted 7473/7869 = 94%, 451 KB/s]Downloaded: 7561 file(s) [attempted 7561/7869 = 96%, 450 KB/s]Downloaded: 7645 file(s) [attempted 7645/7869 = 97%, 1192 KB/s]Downloaded: 7733 file(s) [attempted 7733/7869 = 98%, 1054 KB/s]Downloaded: 7818 file(s) [attempted 7818/7869 = 99%, 520 KB/s]Downloaded: 7869 file(s) [attempted 7869/7869 = 100%, 520 KB/s]
 Decompressing 7869 file(s)
-Unpacked in 21108 ms
+Unpacked in 20971 ms
 Completed successfully!
 $ lake exe cache get
 Current branch: HEAD
 Using cache (Azure) from origin: leanprover-community/mathlib4
 No files to download
 Decompressing 7869 file(s)
-Unpacked in 22845 ms
+Unpacked in 22635 ms
 Completed successfully!
 $ lake build FormalConjectures.WrittenOnTheWallII.GraphConjecture146 FormalConjecturesForMathlib.WrittenOnTheWallII.GraphConjecture142Proof
-✔ [7884/7891] Built FormalConjecturesForMathlib.Algebra.Group.Action.Pointwise.Set.Basic (1.6s)
-✔ [7885/7893] Built FormalConjecturesForMathlib.Algebra.GCDMonoid.Finset (1.7s)
+✔ [7884/7891] Built FormalConjecturesForMathlib.Algebra.Group.Action.Pointwise.Set.Basic (1.3s)
+✔ [7885/7892] Built FormalConjecturesForMathlib.Algebra.GCDMonoid.Finset (1.5s)
 ✔ [7886/7893] Built FormalConjecturesForMathlib.Order.Filter.atTopBot.Finset (1.7s)
-✔ [7887/7893] Built FormalConjecturesForMathlib.Algebra.Group.Indicator (1.6s)
-✔ [7888/7894] Built FormalConjecturesForMathlib.Algebra.Polynomial.Basic (1.9s)
-✔ [7889/7895] Built FormalConjecturesForMathlib.Algebra.Polynomial.Algebra (2.9s)
-✔ [7890/7896] Built FormalConjecturesForMathlib.Algebra.Polynomial.HasseDeriv (2.5s)
-✔ [7891/7897] Built FormalConjecturesForMathlib.Algebra.Powerfree (2.7s)
-✔ [7892/7898] Built FormalConjecturesForMathlib.Algebra.Order.Group.Pointwise.Interval (5.0s)
-✔ [7893/7899] Built FormalConjecturesForMathlib.Algebra.QuadraticAlgebra.Basic (4.1s)
-✔ [7894/7900] Built FormalConjecturesForMathlib.Algebra.QuadraticAlgebra.Instances (3.9s)
-✔ [7895/7901] Built FormalConjecturesForMathlib.AlgebraicGeometry.ProjectiveSpace (3.8s)
-✔ [7896/7901] Built FormalConjecturesForMathlib.Algebra.Group.GrowthFunction (9.5s)
-✔ [7897/7904] Built FormalConjecturesForMathlib.Analysis.Equidistribution.ModOne (2.3s)
-✔ [7898/7905] Built FormalConjecturesForMathlib.Analysis.Asymptotics.Basic (2.6s)
-✔ [7899/7906] Built FormalConjecturesForMathlib.AlgebraicGeometry.VectorBundle (3.7s)
-✔ [7900/7908] Built FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Group (2.6s)
-✔ [7901/7908] Built FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Order (2.4s)
-✔ [7902/7908] Built FormalConjecturesForMathlib.Analysis.Real.Cardinality (2.5s)
-✔ [7903/7908] Built FormalConjecturesForMathlib.Analysis.Fourier.SpectralSets (5.0s)
-✔ [7904/7911] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.NthRoot (3.6s)
-✔ [7905/7912] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.Log.Basic (4.7s)
-✔ [7906/7913] Built FormalConjecturesForMathlib.Analysis.HasGaps (4.7s)
-✔ [7907/7914] Built FormalConjecturesForMathlib.Combinatorics.AP.Basic (4.3s)
-✔ [7908/7914] Built FormalConjecturesForMathlib.Order.Filter.Cofinite (2.5s)
-✔ [7909/7914] Built FormalConjecturesForMathlib.Combinatorics.Additive.Convolution (2.6s)
-✔ [7910/7917] Built FormalConjecturesForMathlib.Combinatorics.Additive.DifferenceBasis (1.8s)
-✔ [7911/7918] Built FormalConjecturesForMathlib.Combinatorics.Additive.RestrictedSumset (1.8s)
-✔ [7912/7919] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.VCDim (2.2s)
-✔ [7913/7920] Built FormalConjecturesForMathlib.Combinatorics.Additive.Coset (6.2s)
-✔ [7914/7920] Built FormalConjecturesForMathlib.Combinatorics.Hypergraph.ThreeUniform (2.7s)
-✔ [7915/7921] Built FormalConjecturesForMathlib.Combinatorics.LatinSquare (2.5s)
-✔ [7916/7923] Built FormalConjecturesForMathlib.Combinatorics.Additive.Basis (7.7s)
-✔ [7917/7924] Built FormalConjecturesForMathlib.Combinatorics.Ramsey (1.8s)
-✔ [7918/7924] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.Sunflower (1.9s)
-✔ [7919/7925] Built FormalConjecturesForMathlib.Combinatorics.Additive.VCDim (6.0s)
-✔ [7920/7926] Built FormalConjecturesForMathlib.Combinatorics.SetTheory.PartitionRelation (1.9s)
-✔ [7921/7927] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Balanced (1.0s)
-✔ [7922/7929] Built FormalConjecturesForMathlib.Combinatorics.Ramsey.Diagonal (2.9s)
-✔ [7923/7929] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Circumference (1.8s)
-✔ [7924/7930] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.CompleteGraphEdgeCount (1.9s)
-✔ [7925/7933] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Clique (2.9s)
-✔ [7926/7933] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.CycleRank (1.9s)
-✔ [7927/7934] Built FormalConjecturesForMathlib.Combinatorics.Basic (15s)
-✔ [7928/7934] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.DiamExtra (2.1s)
-✔ [7929/7937] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Residue (2.4s)
-✔ [7930/7940] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.FractionalAlpha (2.6s)
-✔ [7931/7941] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.VertexDistance (4.4s)
-✔ [7932/7941] Built FormalConjecturesForMathlib.Analysis.Matrix.Spectrum (2.9s)
-✔ [7933/7941] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Degrees (2.5s)
-✔ [7934/7942] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Cvetkovic (2.4s)
-✔ [7935/7943] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Coloring (7.3s)
-✔ [7936/7943] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Independence (2.1s)
-✔ [7937/7944] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SzegedIndex (2.8s)
-✔ [7938/7944] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.WienerIndex (3.1s)
-✔ [7939/7945] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.LovaszTheta (2.9s)
-✔ [7940/7946] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.AnnihilationNumber (2.2s)
-✔ [7941/7946] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Temperature (1.7s)
-✔ [7942/7948] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Induced (2.0s)
-✔ [7943/7949] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Eccentricity (2.9s)
-✔ [7944/7949] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.EdgeColouring (1.7s)
-✔ [7945/7950] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.PathCover (1.0s)
-✔ [7946/7954] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Domination (2.3s)
-✔ [7947/7954] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.LargestInducedTree (1.0s)
-✔ [7948/7955] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.WellTotallyDominated (1.7s)
-✔ [7949/7956] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.HomDensity (2.6s)
-✔ [7950/7957] Built FormalConjecturesForMathlib.Data.Finset.Card (1.6s)
-✔ [7951/7957] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Ramsey (1.8s)
-✔ [7952/7958] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SizeRamsey (1.9s)
-✔ [7953/7959] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Connectivity (1.7s)
-✔ [7954/7961] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Johnson (2.1s)
-✔ [7955/7961] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Matching (2.3s)
-✔ [7956/7961] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SpanningTree (2.1s)
-✔ [7957/7963] Built FormalConjecturesForMathlib.Combinatorics.YoungDiagram (1.7s)
-✔ [7958/7966] Built FormalConjecturesForMathlib.Computability.DFA (1.8s)
-✔ [7959/7967] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.UnitDistancePlaneGraph (2.9s)
-✔ [7960/7968] Built FormalConjecturesForMathlib.Computability.Encoding (1.9s)
-✔ [7961/7969] Built FormalConjecturesForMathlib.Data.Finset.Powerset (1.7s)
-✔ [7962/7970] Built FormalConjecturesForMathlib.Computability.TuringMachine.PostTuringMachine (1.0s)
-✔ [7963/7970] Built FormalConjecturesForMathlib.Data.Int.IntermediateValue (1.4s)
-✔ [7964/7971] Built FormalConjecturesForMathlib.Data.Finset.ReciprocalSum (1.8s)
-✔ [7965/7971] Built FormalConjecturesForMathlib.Data.Nat.Init (1.3s)
-✔ [7966/7973] Built FormalConjecturesForMathlib.Data.Nat.Factorization.Basic (2.2s)
-✔ [7967/7974] Built FormalConjecturesForMathlib.Data.Nat.Full (2.5s)
-✔ [7968/7975] Built FormalConjecturesForMathlib.Computability.TuringMachine.BusyBeavers (2.8s)
-✔ [7969/7976] Built FormalConjecturesForMathlib.Data.Nat.MaxPrimeFac (2.2s)
-✔ [7970/7976] Built FormalConjecturesForMathlib.Data.Nat.Prime.Composite (1.5s)
-✔ [7971/7977] Built FormalConjecturesForMathlib.Data.Nat.Prime.Finset (1.6s)
-✔ [7972/7978] Built FormalConjecturesForMathlib.Data.Nat.Prime.Defs (2.8s)
-✔ [7973/7978] Built FormalConjecturesForMathlib.Data.Nat.PerfectPower (4.3s)
-✔ [7974/7978] Built FormalConjecturesForMathlib.Computability.TuringMachine.Notation (3.4s)
-✔ [7975/7982] Built FormalConjecturesForMathlib.Data.Real.NearestInt (1.7s)
-✔ [7976/7983] Built FormalConjecturesForMathlib.Data.Real.Constants (2.0s)
-✔ [7977/7984] Built FormalConjecturesForMathlib.Data.Set.Interval (1.8s)
-✔ [7978/7985] Built FormalConjecturesForMathlib.Data.Nat.Squarefree (3.9s)
-✔ [7979/7986] Built FormalConjecturesForMathlib.Order.Interval.Finset.Basic (2.0s)
-✔ [7980/7987] Built FormalConjecturesForMathlib.Order.Interval.Finset.Nat (1.9s)
-✔ [7981/7988] Built FormalConjecturesForMathlib.Data.Set.Triplewise (2.4s)
-✔ [7982/7988] Built FormalConjecturesForMathlib.Data.ZMod.Fp (2.1s)
+✔ [7887/7894] Built FormalConjecturesForMathlib.Algebra.Group.Indicator (1.3s)
+✔ [7888/7894] Built FormalConjecturesForMathlib.Algebra.Polynomial.Basic (1.7s)
+✔ [7889/7895] Built FormalConjecturesForMathlib.Algebra.Polynomial.Algebra (2.6s)
+✔ [7890/7896] Built FormalConjecturesForMathlib.Algebra.Polynomial.HasseDeriv (1.9s)
+✔ [7891/7897] Built FormalConjecturesForMathlib.Algebra.Powerfree (2.3s)
+✔ [7892/7898] Built FormalConjecturesForMathlib.Algebra.Order.Group.Pointwise.Interval (5.7s)
+✔ [7893/7899] Built FormalConjecturesForMathlib.Algebra.QuadraticAlgebra.Basic (4.0s)
+✔ [7894/7900] Built FormalConjecturesForMathlib.Algebra.QuadraticAlgebra.Instances (3.6s)
+✔ [7895/7901] Built FormalConjecturesForMathlib.AlgebraicGeometry.ProjectiveSpace (3.3s)
+✔ [7896/7901] Built FormalConjecturesForMathlib.Algebra.Group.GrowthFunction (8.9s)
+✔ [7897/7904] Built FormalConjecturesForMathlib.Analysis.Equidistribution.ModOne (2.0s)
+✔ [7898/7905] Built FormalConjecturesForMathlib.Analysis.Asymptotics.Basic (2.4s)
+✔ [7899/7906] Built FormalConjecturesForMathlib.AlgebraicGeometry.VectorBundle (3.4s)
+✔ [7900/7908] Built FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Group (2.3s)
+✔ [7901/7908] Built FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Order (2.1s)
+✔ [7902/7908] Built FormalConjecturesForMathlib.Analysis.Real.Cardinality (1.0s)
+✔ [7903/7910] Built FormalConjecturesForMathlib.Analysis.Fourier.SpectralSets (5.4s)
+✔ [7904/7911] Built FormalConjecturesForMathlib.Combinatorics.AP.Basic (3.3s)
+✔ [7905/7912] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.NthRoot (3.9s)
+✔ [7906/7913] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.Log.Basic (4.4s)
+✔ [7907/7913] Built FormalConjecturesForMathlib.Order.Filter.Cofinite (1.8s)
+✔ [7908/7914] Built FormalConjecturesForMathlib.Combinatorics.Additive.Convolution (2.1s)
+✔ [7909/7914] Built FormalConjecturesForMathlib.Analysis.HasGaps (4.5s)
+✔ [7910/7917] Built FormalConjecturesForMathlib.Combinatorics.Additive.DifferenceBasis (1.6s)
+✔ [7911/7918] Built FormalConjecturesForMathlib.Combinatorics.Additive.RestrictedSumset (1.4s)
+✔ [7912/7919] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.VCDim (1.9s)
+✔ [7913/7920] Built FormalConjecturesForMathlib.Combinatorics.Additive.Coset (5.6s)
+✔ [7914/7920] Built FormalConjecturesForMathlib.Combinatorics.Hypergraph.ThreeUniform (1.7s)
+✔ [7915/7921] Built FormalConjecturesForMathlib.Combinatorics.LatinSquare (2.8s)
+✔ [7916/7923] Built FormalConjecturesForMathlib.Combinatorics.Additive.Basis (7.2s)
+✔ [7917/7924] Built FormalConjecturesForMathlib.Combinatorics.Ramsey (1.5s)
+✔ [7918/7925] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.Sunflower (1.7s)
+✔ [7919/7925] Built FormalConjecturesForMathlib.Combinatorics.Additive.VCDim (5.5s)
+✔ [7920/7926] Built FormalConjecturesForMathlib.Combinatorics.SetTheory.PartitionRelation (1.7s)
+✔ [7921/7927] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Balanced (1.7s)
+✔ [7922/7929] Built FormalConjecturesForMathlib.Combinatorics.Ramsey.Diagonal (2.6s)
+✔ [7923/7930] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Circumference (1.6s)
+✔ [7924/7930] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.CompleteGraphEdgeCount (1.5s)
+✔ [7925/7934] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Clique (2.4s)
+✔ [7926/7934] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.CycleRank (1.6s)
+✔ [7927/7934] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.DiamExtra (1.8s)
+✔ [7928/7934] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Residue (1.8s)
+✔ [7929/7937] Built FormalConjecturesForMathlib.Combinatorics.Basic (14s)
+✔ [7930/7940] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.FractionalAlpha (1.7s)
+✔ [7931/7941] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.VertexDistance (3.8s)
+✔ [7932/7941] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Degrees (2.3s)
+✔ [7933/7942] Built FormalConjecturesForMathlib.Analysis.Matrix.Spectrum (3.2s)
+✔ [7934/7942] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Cvetkovic (2.2s)
+✔ [7935/7943] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Independence (1.0s)
+✔ [7936/7943] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Coloring (7.1s)
+✔ [7937/7943] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SzegedIndex (2.3s)
+✔ [7938/7943] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.WienerIndex (2.8s)
+✔ [7939/7945] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Temperature (1.6s)
+✔ [7940/7946] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.AnnihilationNumber (1.9s)
+✔ [7941/7947] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.LovaszTheta (2.5s)
+✔ [7942/7948] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Eccentricity (2.5s)
+✔ [7943/7949] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Induced (1.8s)
+✔ [7944/7949] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.PathCover (1.8s)
+✔ [7945/7950] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.EdgeColouring (1.5s)
+✔ [7946/7953] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Domination (2.2s)
+✔ [7947/7954] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.WellTotallyDominated (1.6s)
+✔ [7948/7955] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.LargestInducedTree (1.7s)
+✔ [7949/7956] Built FormalConjecturesForMathlib.Data.Finset.Card (1.3s)
+✔ [7950/7957] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.HomDensity (2.2s)
+✔ [7951/7957] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Ramsey (1.5s)
+✔ [7952/7958] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SizeRamsey (1.7s)
+✔ [7953/7959] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Connectivity (1.5s)
+✔ [7954/7960] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Johnson (1.9s)
+✔ [7955/7961] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Matching (1.9s)
+✔ [7956/7961] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SpanningTree (1.9s)
+✔ [7957/7964] Built FormalConjecturesForMathlib.Combinatorics.YoungDiagram (1.4s)
+✔ [7958/7966] Built FormalConjecturesForMathlib.Computability.DFA (1.7s)
+✔ [7959/7968] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.UnitDistancePlaneGraph (2.6s)
+✔ [7960/7968] Built FormalConjecturesForMathlib.Computability.Encoding (1.7s)
+✔ [7961/7969] Built FormalConjecturesForMathlib.Computability.TuringMachine.PostTuringMachine (1.6s)
+✔ [7962/7970] Built FormalConjecturesForMathlib.Data.Finset.Powerset (1.5s)
+✔ [7963/7970] Built FormalConjecturesForMathlib.Data.Int.IntermediateValue (1.3s)
+✔ [7964/7971] Built FormalConjecturesForMathlib.Data.Finset.ReciprocalSum (1.5s)
+✔ [7965/7972] Built FormalConjecturesForMathlib.Data.Nat.Init (1.1s)
+✔ [7966/7973] Built FormalConjecturesForMathlib.Data.Nat.Factorization.Basic (1.9s)
+✔ [7967/7974] Built FormalConjecturesForMathlib.Data.Nat.Full (2.1s)
+✔ [7968/7975] Built FormalConjecturesForMathlib.Computability.TuringMachine.BusyBeavers (2.0s)
+✔ [7969/7975] Built FormalConjecturesForMathlib.Data.Nat.MaxPrimeFac (1.8s)
+✔ [7970/7976] Built FormalConjecturesForMathlib.Data.Nat.Prime.Composite (1.3s)
+✔ [7971/7977] Built FormalConjecturesForMathlib.Data.Nat.Prime.Finset (1.4s)
+✔ [7972/7978] Built FormalConjecturesForMathlib.Data.Nat.PerfectPower (4.0s)
+✔ [7973/7978] Built FormalConjecturesForMathlib.Data.Nat.Prime.Defs (2.5s)
+✔ [7974/7980] Built FormalConjecturesForMathlib.Computability.TuringMachine.Notation (3.1s)
+✔ [7975/7982] Built FormalConjecturesForMathlib.Data.Real.NearestInt (1.6s)
+✔ [7976/7983] Built FormalConjecturesForMathlib.Data.Set.Interval (1.4s)
+✔ [7977/7984] Built FormalConjecturesForMathlib.Data.Real.Constants (2.6s)
+✔ [7978/7985] Built FormalConjecturesForMathlib.Data.Nat.Squarefree (3.7s)
+✔ [7979/7985] Built FormalConjecturesForMathlib.Order.Interval.Finset.Basic (1.7s)
+✔ [7980/7987] Built FormalConjecturesForMathlib.Order.Interval.Finset.Nat (1.8s)
+✔ [7981/7988] Built FormalConjecturesForMathlib.Data.Set.Triplewise (2.1s)
+✔ [7982/7988] Built FormalConjecturesForMathlib.Data.ZMod.Fp (1.8s)
 ✔ [7983/7988] Built FormalConjecturesForMathlib.Data.ZMod.PerfectDifferenceSet (1.7s)
-✔ [7984/7991] Built FormalConjecturesForMathlib.FieldTheory.MvRatFunc.Defs (2.3s)
-✔ [7985/7992] Built FormalConjecturesForMathlib.Geometry.Metric (1.9s)
-✔ [7986/7994] Built FormalConjecturesForMathlib.Geometry.Euclidean (2.8s)
-✔ [7987/7994] Built FormalConjecturesForMathlib.Logic.Equiv.Fin.Rotate (1.7s)
-✔ [7988/7994] Built FormalConjecturesForMathlib.Data.Set.Density (5.4s)
-✔ [7989/7996] Built FormalConjecturesForMathlib.LinearAlgebra.AffineSpace.Simplex.Basic (2.7s)
-✔ [7990/7998] Built FormalConjecturesForMathlib.Geometry.«3d» (3.4s)
-✔ [7991/7998] Built FormalConjecturesForMathlib.LinearAlgebra.GeneralLinearGroup (2.7s)
-✔ [7992/8000] Built FormalConjecturesForMathlib.NumberTheory.AdditivelyComplete (2.1s)
-✔ [7993/8000] Built FormalConjecturesForMathlib.NumberTheory.Amicable (1.0s)
-✔ [7994/8000] Built FormalConjecturesForMathlib.NumberTheory.BeurlingPrimes (1.9s)
-✔ [7995/8001] Built FormalConjecturesForMathlib.NumberTheory.CoveringSystem (2.0s)
-✔ [7996/8002] Built FormalConjecturesForMathlib.LinearAlgebra.SpecialLinearGroup (3.0s)
-✔ [7997/8003] Built FormalConjecturesForMathlib.NumberTheory.DirichletCharacter.Basic (2.5s)
-✔ [7998/8004] Built FormalConjecturesForMathlib.NumberTheory.Divisors (1.0s)
-✔ [7999/8005] Built FormalConjecturesForMathlib.Geometry.«2d» (8.8s)
-✔ [8000/8006] Built FormalConjecturesForMathlib.NumberTheory.Carmichael (6.0s)
-✔ [8001/8007] Built FormalConjecturesForMathlib.NumberTheory.Lacunary (2.7s)
-✔ [8002/8008] Built FormalConjecturesForMathlib.NumberTheory.LegendreSymbol.Basic (2.6s)
-✔ [8003/8009] Built FormalConjecturesForMathlib.NumberTheory.NormalNumber (1.9s)
-✔ [8004/8010] Built FormalConjecturesForMathlib.NumberTheory.PracticalNumbers (1.7s)
-✔ [8005/8011] Built FormalConjecturesForMathlib.NumberTheory.NumberField.Quadratic (2.6s)
-✔ [8006/8012] Built FormalConjecturesForMathlib.NumberTheory.PrimeGap (1.7s)
-✔ [8007/8013] Built FormalConjecturesForMathlib.NumberTheory.PisotNumber (3.7s)
-✔ [8008/8014] Built FormalConjecturesForMathlib.NumberTheory.SierpinskiNumber (1.6s)
-✔ [8009/8015] Built FormalConjecturesForMathlib.NumberTheory.Primitive (2.0s)
-✔ [8010/8016] Built FormalConjecturesForMathlib.Probability.FiniteMethod (1.9s)
-✔ [8011/8018] Built FormalConjecturesForMathlib.NumberTheory.WallSunSunPrimes (3.1s)
-✔ [8012/8018] Built FormalConjecturesForMathlib.SetTheory.Cardinal.Continuum (1.8s)
-✔ [8013/8019] Built FormalConjecturesForMathlib.SetTheory.Cardinal.Arithmetic (2.1s)
-✔ [8014/8020] Built FormalConjecturesForMathlib.SetTheory.Cardinal.SimpleGraph (1.8s)
-✔ [8015/8022] Built FormalConjecturesForMathlib.Topology.AbsoluteNeighborhoodRetract (1.8s)
-✔ [8016/8024] Built FormalConjecturesForMathlib.Topology.Discrete (1.8s)
-✔ [8017/8024] Built FormalConjecturesForMathlib.Topology.GDelta (1.8s)
-✔ [8018/8027] Built FormalConjecturesUtil.Answer.Syntax (379ms)
-✔ [8019/8028] Built FormalConjecturesUtil.Answer (1.2s)
-✔ [8020/8035] Built FormalConjecturesForMathlib.Topology.LebesgueCoveringDimension (2.0s)
-✔ [8021/8035] Built FormalConjecturesForMathlib.Topology.Homogeneous (1.7s)
-✔ [8022/8038] Built FormalConjecturesForMathlib.Topology.MetricSpace.MetricSeparated (1.9s)
-✔ [8023/8038] Built FormalConjecturesForMathlib.Lean.Elab.InfoTree.Util (526ms)
-✔ [8025/8039] Built FormalConjecturesUtil.Linters.CopyrightLinter (814ms)
-✔ [8026/8039] Built FormalConjecturesUtil.Linters.ModuleDocstringLinter (1.2s)
-✔ [8027/8039] Built FormalConjecturesUtil.Linters.NamespaceLinter (846ms)
-✔ [8028/8039] Built FormalConjecturesUtil.Attributes.AMS (2.1s)
-✔ [8029/8039] Built FormalConjecturesForMathlib.Tactic.Linter.Term (886ms)
-✔ [8030/8039] Built FormalConjecturesUtil.Linters.ExistsImplicationLinter (723ms)
-✔ [8031/8039] Built FormalConjecturesUtil.Attributes.Basic (2.9s)
-✔ [8032/8039] Built FormalConjecturesForMathlib (6.6s)
-✔ [8033/8039] Built FormalConjecturesUtil.Linters.CategoryDocstringLinter (2.7s)
-✔ [8034/8039] Built FormalConjecturesUtil.Linters.CategoryLinter (3.2s)
-✔ [8035/8039] Built FormalConjecturesUtil.Linters.AnswerLinter (2.2s)
-✔ [8036/8039] Built FormalConjecturesUtil.Linters.AMSLinter (3.3s)
-✔ [8037/8039] Built FormalConjecturesUtil (4.6s)
-✔ [8038/8039] Built FormalConjectures.WrittenOnTheWallII.GraphConjecture146 (5.2s)
-✔ [8039/8039] Built FormalConjecturesForMathlib.WrittenOnTheWallII.GraphConjecture142Proof (20s)
+✔ [7984/7991] Built FormalConjecturesForMathlib.FieldTheory.MvRatFunc.Defs (2.1s)
+✔ [7985/7992] Built FormalConjecturesForMathlib.Geometry.Metric (1.6s)
+✔ [7986/7993] Built FormalConjecturesForMathlib.Geometry.Euclidean (2.6s)
+✔ [7987/7994] Built FormalConjecturesForMathlib.Logic.Equiv.Fin.Rotate (1.4s)
+✔ [7988/7995] Built FormalConjecturesForMathlib.LinearAlgebra.AffineSpace.Simplex.Basic (2.2s)
+✔ [7989/7996] Built FormalConjecturesForMathlib.Data.Set.Density (4.0s)
+✔ [7990/7997] Built FormalConjecturesForMathlib.Geometry.«3d» (3.2s)
+✔ [7991/7998] Built FormalConjecturesForMathlib.LinearAlgebra.GeneralLinearGroup (2.5s)
+✔ [7992/7999] Built FormalConjecturesForMathlib.NumberTheory.AdditivelyComplete (1.9s)
+✔ [7993/7999] Built FormalConjecturesForMathlib.NumberTheory.Amicable (1.8s)
+✔ [7994/8000] Built FormalConjecturesForMathlib.NumberTheory.BeurlingPrimes (1.7s)
+✔ [7995/8001] Built FormalConjecturesForMathlib.NumberTheory.CoveringSystem (1.7s)
+✔ [7996/8002] Built FormalConjecturesForMathlib.LinearAlgebra.SpecialLinearGroup (2.0s)
+✔ [7997/8003] Built FormalConjecturesForMathlib.NumberTheory.DirichletCharacter.Basic (2.1s)
+✔ [7998/8004] Built FormalConjecturesForMathlib.NumberTheory.Divisors (2.1s)
+✔ [7999/8005] Built FormalConjecturesForMathlib.NumberTheory.Lacunary (2.5s)
+✔ [8000/8006] Built FormalConjecturesForMathlib.NumberTheory.LegendreSymbol.Basic (2.5s)
+✔ [8001/8007] Built FormalConjecturesForMathlib.Geometry.«2d» (8.8s)
+✔ [8002/8008] Built FormalConjecturesForMathlib.NumberTheory.Carmichael (7.1s)
+✔ [8003/8009] Built FormalConjecturesForMathlib.NumberTheory.NormalNumber (1.6s)
+✔ [8004/8010] Built FormalConjecturesForMathlib.NumberTheory.PracticalNumbers (1.5s)
+✔ [8005/8011] Built FormalConjecturesForMathlib.NumberTheory.NumberField.Quadratic (2.5s)
+✔ [8006/8012] Built FormalConjecturesForMathlib.NumberTheory.PrimeGap (1.5s)
+✔ [8007/8013] Built FormalConjecturesForMathlib.NumberTheory.PisotNumber (3.2s)
+✔ [8008/8014] Built FormalConjecturesForMathlib.NumberTheory.SierpinskiNumber (1.3s)
+✔ [8009/8015] Built FormalConjecturesForMathlib.NumberTheory.Primitive (1.8s)
+✔ [8010/8016] Built FormalConjecturesForMathlib.Probability.FiniteMethod (1.7s)
+✔ [8011/8017] Built FormalConjecturesForMathlib.SetTheory.Cardinal.Continuum (1.5s)
+✔ [8012/8018] Built FormalConjecturesForMathlib.SetTheory.Cardinal.Arithmetic (1.9s)
+✔ [8013/8019] Built FormalConjecturesForMathlib.NumberTheory.WallSunSunPrimes (2.0s)
+✔ [8014/8022] Built FormalConjecturesForMathlib.SetTheory.Cardinal.SimpleGraph (1.7s)
+✔ [8015/8022] Built FormalConjecturesForMathlib.Topology.AbsoluteNeighborhoodRetract (1.4s)
+✔ [8016/8022] Built FormalConjecturesForMathlib.Topology.Discrete (1.6s)
+✔ [8017/8024] Built FormalConjecturesForMathlib.Topology.GDelta (1.5s)
+✔ [8018/8024] Built FormalConjecturesUtil.Answer.Syntax (338ms)
+✔ [8019/8028] Built FormalConjecturesForMathlib.Topology.LebesgueCoveringDimension (1.6s)
+✔ [8020/8031] Built FormalConjecturesForMathlib.Topology.MetricSpace.MetricSeparated (1.7s)
+✔ [8021/8031] Built FormalConjecturesForMathlib.Topology.Homogeneous (1.4s)
+✔ [8022/8035] Built FormalConjecturesUtil.Answer (1.1s)
+✔ [8024/8039] Built FormalConjecturesUtil.Linters.CopyrightLinter (698ms)
+✔ [8025/8039] Built FormalConjecturesForMathlib.Lean.Elab.InfoTree.Util (434ms)
+✔ [8026/8039] Built FormalConjecturesForMathlib.Tactic.Linter.Term (777ms)
+✔ [8027/8039] Built FormalConjecturesUtil.Linters.ModuleDocstringLinter (1.1s)
+✔ [8028/8039] Built FormalConjecturesUtil.Attributes.AMS (1.9s)
+✔ [8029/8039] Built FormalConjecturesUtil.Linters.NamespaceLinter (694ms)
+✔ [8030/8039] Built FormalConjecturesUtil.Linters.ExistsImplicationLinter (748ms)
+✔ [8031/8039] Built FormalConjecturesUtil.Attributes.Basic (2.8s)
+✔ [8032/8039] Built FormalConjecturesForMathlib (5.8s)
+✔ [8033/8039] Built FormalConjecturesUtil.Linters.CategoryDocstringLinter (2.4s)
+✔ [8034/8039] Built FormalConjecturesUtil.Linters.CategoryLinter (2.6s)
+✔ [8035/8039] Built FormalConjecturesUtil.Linters.AnswerLinter (2.5s)
+✔ [8036/8039] Built FormalConjecturesUtil.Linters.AMSLinter (2.8s)
+✔ [8037/8039] Built FormalConjecturesUtil (4.3s)
+✔ [8038/8039] Built FormalConjectures.WrittenOnTheWallII.GraphConjecture146 (4.7s)
+✔ [8039/8039] Built FormalConjecturesForMathlib.WrittenOnTheWallII.GraphConjecture142Proof (19s)
 Build completed successfully (8039 jobs).
 $ lake env lean -DwarningAsError=true WOWII146.lean
 WrittenOnTheWallII.GraphConjecture146.conjecture146.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] [Nontrivial α]
